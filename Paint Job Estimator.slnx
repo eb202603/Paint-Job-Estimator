@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Paint Job Estimator/Paint Job Estimator.vcxproj" Id="27b81e6e-94df-4ff0-a378-ff834507308f" />
+</Solution>
